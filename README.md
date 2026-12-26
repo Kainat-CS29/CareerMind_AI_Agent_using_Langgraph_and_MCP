@@ -116,7 +116,8 @@ Open the `gradio.live` link and sign in with username `user` and your password.
 The link works only while the cell is running. Everyone signed in shares the
 same notes file and uses your API keys.
 
-
+#Website_Link
+https://careermind-ai.ai.studio
 
 #Project in HuggingFace App
 
