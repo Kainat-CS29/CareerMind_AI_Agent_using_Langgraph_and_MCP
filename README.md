@@ -1,6 +1,6 @@
 # CareerMind_AI_Agent_using_Langgraph_and_MCP
 
-# CareerMind AI: AI/ML Career Intelligence Agent
+## CareerMind AI: AI/ML Career Intelligence Agent
 
 Author: Kainat Bibi 
 
