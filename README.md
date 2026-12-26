@@ -118,7 +118,12 @@ same notes file and uses your API keys.
 
 
 
-#Project Demo in HuggingFace App
+#Project in HuggingFace App
 
 <img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/54fde32d-c48f-4287-8be0-e82c9aa9da07" />
 <img width="1920" height="1080" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/0f47de6a-83da-463b-a0cd-8f80f23ccf9b" />
+
+## 🎥 CareerMind AI Demo
+
+<video src="assets/CareerMind_AI_Demo.mp4" controls width="100%"></video>
+
