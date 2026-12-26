@@ -125,5 +125,5 @@ same notes file and uses your API keys.
 
 ## 🎥 CareerMind AI Demo
 
-<video src="assets/CareerMind_AI_Demo.mp4" controls width="100%"></video>
+<video src="assets/CareerMind_AI_Demo (2).mp4" controls width="100%"></video>
 
