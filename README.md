@@ -115,3 +115,10 @@ os.environ["APP_PASSWORD"] = getpass("Choose a website password: ")
 Open the `gradio.live` link and sign in with username `user` and your password.
 The link works only while the cell is running. Everyone signed in shares the
 same notes file and uses your API keys.
+
+
+
+#Project Demo in HuggingFace App
+
+<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/54fde32d-c48f-4287-8be0-e82c9aa9da07" />
+<img width="1920" height="1080" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/0f47de6a-83da-463b-a0cd-8f80f23ccf9b" />
